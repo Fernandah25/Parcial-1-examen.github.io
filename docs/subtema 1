@@ -1,0 +1,101 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Subtema 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #c2f0f7, #D18552);
+      font-family: 'Quicksand', sans-serif;
+      color: #034040;
+      margin: 30px;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4 {
+      text-align: center;
+      margin: 10px 0;
+      color: #006d77;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    h2 {
+      font-size: 28px;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: normal;
+    }
+
+    h4 {
+      font-size: 18px;
+      font-style: italic;
+    }
+
+    hr {
+      border: 1px solid #00b4d8;
+      width: 80%;
+      margin: 20px auto;
+    }
+
+    blockquote {
+      background: #e0f7fa;
+      border-left: 8px solid #00bfa6;
+      padding: 20px 30px;
+      margin: 30px auto;
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    a {
+      display: inline-block;
+      margin: 10px 0;
+      color: #007f91;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #005f6b;
+      text-decoration: underline;
+      transform: scale(1.05);
+    }
+
+    p {
+      text-align: justify;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>CBTis 116</h1>
+  <h2>Implementa páginas web</h2>
+  <h3>Alumnas: Aguirre Gutiérrez Juanita Ofelia, Cruz Bustamante Annah Haday, Hernandez Hernandez Maria Fernanda</h3>
+  <h4>Profesora: Kenia Adolfina Olachea Torres</h4>
+  <hr />
+
+  <blockquote>
+    <h2>Contaminación ambiental y sus efectos</h2>
+    <p><a href="Demo-3.html">⟵ Regresar</a></p>
+    <p>La contaminación ambiental es uno de los problemas más graves que enfrenta la humanidad en la actualidad. Se refiere a la presencia de sustancias o agentes dañinos en el aire, el agua, el suelo y hasta en el ambiente sonoro, que alteran el equilibrio natural y ponen en riesgo la salud de los seres vivos.</p>
+
+    <p>Entre los principales tipos de contaminación se encuentra la contaminación del aire, causada por gases tóxicos provenientes de fábricas, automóviles y la quema de combustibles fósiles. Este tipo de contaminación genera enfermedades respiratorias, como asma o bronquitis, además de contribuir al calentamiento global.</p>
+
+    <p>La contaminación del agua es otra de las más preocupantes, ya que afecta ríos, lagos y mares. El vertido de desechos industriales, químicos y basura en el agua provoca la muerte de especies acuáticas y pone en riesgo la salud de las personas que dependen de estas fuentes para beber o cultivar.</p>
+
+    <p>La contaminación del suelo, por otro lado, se debe al uso excesivo de pesticidas, fertilizantes y a la acumulación de desechos sólidos que impiden que la tierra mantenga su fertilidad natural. Esto afecta directamente la producción de alimentos y la biodiversidad.</p>
+
+    <p>No podemos olvidar la contaminación sonora, que aunque no es visible, afecta la calidad de vida. Los ruidos constantes en las ciudades, generados por el tráfico, la industria y otras actividades humanas, provocan estrés, problemas de sueño y daños en el sistema auditivo.</p>
+
+    <p>En conjunto, la contaminación ambiental impacta tanto en la salud humana como en los ecosistemas. Afecta la calidad del aire que respiramos, el agua que bebemos y los alimentos que consumimos. Por eso, entender sus causas y consecuencias es fundamental para poder tomar acciones que reduzcan su avance y protejan nuestro planeta para las futuras generaciones.</p>
+
+    <p><a href="Demo-3.html">⟵ Regresar</a></p>
+  </blockquote>
+</body>
+</html>
